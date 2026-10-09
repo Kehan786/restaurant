@@ -5,7 +5,7 @@ import Card from "@/components/ui/Card";
 import Button from "@/components/ui/Button";
 import Input from "@/components/ui/Input";
 import "./RestaurantApp.css"; // Pfad zur CSS-Datei
-import { initialMenu, MenuItem, MenuCategory, MenuType, MenuData } from "@/components/alleArtikeln";
+import { initialMenu, MenuItem, MenuType } from "@/components/alleArtikeln";
 import { generateReceiptJSON } from "@/components/rechnungsvorlage";
 
 type OrderItem = {
@@ -43,27 +43,8 @@ export default function RestaurantApp() {
   const [diversAmount, setDiversAmount] = useState<string>("");
 
 
-  // Funktion zur automatischen Generierung von IDs
-  const generateMenuWithIds = (menuData: MenuData): MenuData => {
-    let currentId = 1;
-
-    const generateIdsForCategory = (category: MenuCategory): MenuCategory => {
-      return {
-        ...category,
-        items: category.items.map((item) => ({
-          ...item,
-          id: currentId++,
-        })),
-      };
-    };
-
-    return {
-      speisen: menuData.speisen.map(generateIdsForCategory),
-      getraenke: menuData.getraenke.map(generateIdsForCategory),
-    };
-  }
-
-  const menu = generateMenuWithIds(initialMenu);
+  // Stabile IDs erhalten die Zuordnung bereits gespeicherter Bestellungen.
+  const menu = initialMenu;
 
   const handleMenuTypeChange = (type: MenuType) => {
     setMenuType(type);
@@ -74,11 +55,14 @@ export default function RestaurantApp() {
     if (!selectedTable) return;
     const updatedTables = tables.map((table) => {
       if (table.id === selectedTable.id) {
-        const existingOrder = table.orders.find((order) => order.item.id === item.id);
+        // Neue Preise als eigene Position erfassen; alte Bestellungen behalten ihren Preis.
+        const existingOrder = table.orders.find(
+          (order) => order.item.id === item.id && order.item.price === item.price
+        );
         let newOrders;
         if (existingOrder) {
           newOrders = table.orders.map((order) =>
-            order.item.id === item.id ? { 
+            order.item.id === item.id && order.item.price === item.price ? {
               ...order, 
               quantity: order.quantity + 1 
             } : order

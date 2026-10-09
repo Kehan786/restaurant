@@ -1,0 +1,1196 @@
+{
+  "source": "20260907-mendoza_speisekarte-FIN.pdf",
+  "notes": [
+    "12 neue Einträge; Kaiserschmarrn und Schweinebraten waren bereits vorhanden und wurden aktualisiert.",
+    "Country Potato, Beef Potato und Black Tiger Potato behalten ihre Namen.",
+    "Country Potatoes entspricht der Beilage Wedges (5,00 €).",
+    "Hefeweizen wurde entsprechend der Karte von Fassbier zu Flaschenbier verschoben.",
+    "Weiterhin entfernte Artikel sind unten mit bisherigem Preis und stabiler ID archiviert.",
+    "Auf Nutzerwunsch wieder aufgenommen: Steaks, Kinder, Beilagen, Mittag, Berliner Weisse, Bierprobe, Cocktails, Aperitif, Schaumweine und Glühwein. Bisherige Preise und IDs bleiben erhalten. Limoncello Hot Don bleibt entfernt."
+  ],
+  "counts": {
+    "before": 305,
+    "after": 292,
+    "price_updates": 105,
+    "added": 12,
+    "removed": 25,
+    "restored": 40
+  },
+  "price_updates": [
+    {
+      "name": "Gambas Al Aioli",
+      "id": 5,
+      "old_price": 15.9,
+      "new_price": 16.9
+    },
+    {
+      "name": "American Salat",
+      "id": 9,
+      "old_price": 15.9,
+      "new_price": 16.9
+    },
+    {
+      "name": "Caesar Salat",
+      "id": 10,
+      "old_price": 16.9,
+      "new_price": 17.9
+    },
+    {
+      "name": "Mendoza Club Salat",
+      "id": 11,
+      "old_price": 17.9,
+      "new_price": 18.9
+    },
+    {
+      "name": "Scampi Salat",
+      "id": 12,
+      "old_price": 19.9,
+      "new_price": 21.9
+    },
+    {
+      "name": "Hüftsteak 200gr",
+      "id": 13,
+      "old_price": 20.9,
+      "new_price": 23.9
+    },
+    {
+      "name": "Hüftsteak 300gr",
+      "id": 14,
+      "old_price": 29.9,
+      "new_price": 34.9
+    },
+    {
+      "name": "Hüftsteak 500gr",
+      "id": 15,
+      "old_price": 44.9,
+      "new_price": 49.9
+    },
+    {
+      "name": "Rumpsteak 200gr",
+      "id": 16,
+      "old_price": 25.9,
+      "new_price": 28.9
+    },
+    {
+      "name": "Rumpsteak 300gr",
+      "id": 17,
+      "old_price": 34.9,
+      "new_price": 37.9
+    },
+    {
+      "name": "Rumpsteak 500gr",
+      "id": 18,
+      "old_price": 49.9,
+      "new_price": 55.9
+    },
+    {
+      "name": "Ribeye Steak 250gr",
+      "id": 19,
+      "old_price": 27.9,
+      "new_price": 31.9
+    },
+    {
+      "name": "Ribeye Steak 350gr",
+      "id": 20,
+      "old_price": 34.9,
+      "new_price": 38.9
+    },
+    {
+      "name": "Ribeye Steak 500gr",
+      "id": 21,
+      "old_price": 49.9,
+      "new_price": 58.9
+    },
+    {
+      "name": "Super Cut 230gr",
+      "id": 22,
+      "old_price": 29.9,
+      "new_price": 35.9
+    },
+    {
+      "name": "Super Cut 450gr",
+      "id": 23,
+      "old_price": 51.9,
+      "new_price": 59.9
+    },
+    {
+      "name": "Filet Steak 200gr",
+      "id": 24,
+      "old_price": 29.9,
+      "new_price": 33.9
+    },
+    {
+      "name": "Filet Steak 300gr",
+      "id": 25,
+      "old_price": 39.5,
+      "new_price": 43.9
+    },
+    {
+      "name": "Filet Steak 400gr",
+      "id": 26,
+      "old_price": 52.5,
+      "new_price": 56.9
+    },
+    {
+      "name": "Sirloin Filet 200gr",
+      "id": 27,
+      "old_price": 23.9,
+      "new_price": 27.9
+    },
+    {
+      "name": "Sirloin Filet 300gr",
+      "id": 28,
+      "old_price": 31.9,
+      "new_price": 36.9
+    },
+    {
+      "name": "Sirloin Filet 400gr",
+      "id": 29,
+      "old_price": 43.9,
+      "new_price": 49.9
+    },
+    {
+      "name": "Roastbeef",
+      "id": 34,
+      "old_price": 18.9,
+      "new_price": 20.9
+    },
+    {
+      "name": "Country Potato",
+      "id": 37,
+      "old_price": 15.9,
+      "new_price": 17.9
+    },
+    {
+      "name": "Beef Potato",
+      "id": 38,
+      "old_price": 16.9,
+      "new_price": 18.9
+    },
+    {
+      "name": "Black Tiger Potato",
+      "id": 39,
+      "old_price": 20.9,
+      "new_price": 22.9
+    },
+    {
+      "name": "Rinderpfanne",
+      "id": 40,
+      "old_price": 23.9,
+      "new_price": 25.9
+    },
+    {
+      "name": "Putensteak",
+      "id": 41,
+      "old_price": 16.9,
+      "new_price": 19.9
+    },
+    {
+      "name": "Hauspfanne",
+      "id": 42,
+      "old_price": 22.9,
+      "new_price": 25.9
+    },
+    {
+      "name": "Schweinemedaillons",
+      "id": 43,
+      "old_price": 18.9,
+      "new_price": 21.9
+    },
+    {
+      "name": "Schweinefiletpfanne",
+      "id": 44,
+      "old_price": 23.9,
+      "new_price": 25.9
+    },
+    {
+      "name": "Champignon Steak 200gr",
+      "id": 45,
+      "old_price": 22.9,
+      "new_price": 27.9
+    },
+    {
+      "name": "Champignon Steak 300gr",
+      "id": 46,
+      "old_price": 31.9,
+      "new_price": 38.9
+    },
+    {
+      "name": "Spare Ribs",
+      "id": 48,
+      "old_price": 20.9,
+      "new_price": 22.9
+    },
+    {
+      "name": "Pfeffersteak 200gr",
+      "id": 49,
+      "old_price": 24.9,
+      "new_price": 27.9
+    },
+    {
+      "name": "Pfeffersteak 300gr",
+      "id": 50,
+      "old_price": 33.9,
+      "new_price": 38.9
+    },
+    {
+      "name": "Mendoza Grillteller",
+      "id": 51,
+      "old_price": 22.5,
+      "new_price": 25.9
+    },
+    {
+      "name": "Filet Tournedos",
+      "id": 52,
+      "old_price": 30.9,
+      "new_price": 36.9
+    },
+    {
+      "name": "Wiener Schnitzel",
+      "id": 53,
+      "old_price": 24.9,
+      "new_price": 26.9
+    },
+    {
+      "name": "Mendoza Schnitzel",
+      "id": 54,
+      "old_price": 24.5,
+      "new_price": 26.5
+    },
+    {
+      "name": "Lammfilet",
+      "id": 55,
+      "old_price": 28.9,
+      "new_price": 32.9
+    },
+    {
+      "name": "Lachsfilet",
+      "id": 56,
+      "old_price": 24.9,
+      "new_price": 28.9
+    },
+    {
+      "name": "Royal Burger 160gr",
+      "id": 59,
+      "old_price": 11.9,
+      "new_price": 15.9
+    },
+    {
+      "name": "Royal Burger 320gr",
+      "id": 60,
+      "old_price": 18.9,
+      "new_price": 20.9
+    },
+    {
+      "name": "Champi Burger 160gr",
+      "id": 61,
+      "old_price": 15.9,
+      "new_price": 17.9
+    },
+    {
+      "name": "Champi Burger 320gr",
+      "id": 62,
+      "old_price": 19.9,
+      "new_price": 22.9
+    },
+    {
+      "name": "Chili-Cheese 160gr",
+      "id": 65,
+      "old_price": 15.9,
+      "new_price": 17.9
+    },
+    {
+      "name": "Chili-Cheese 320gr",
+      "id": 66,
+      "old_price": 19.9,
+      "new_price": 22.9
+    },
+    {
+      "name": "Bacon Burger 160gr",
+      "id": 67,
+      "old_price": 15.9,
+      "new_price": 17.9
+    },
+    {
+      "name": "Bacon Burger 320gr",
+      "id": 68,
+      "old_price": 19.9,
+      "new_price": 22.9
+    },
+    {
+      "name": "Giant Burger 160gr",
+      "id": 69,
+      "old_price": 14.9,
+      "new_price": 17.9
+    },
+    {
+      "name": "Giant Burger 320gr",
+      "id": 70,
+      "old_price": 18.9,
+      "new_price": 22.9
+    },
+    {
+      "name": "Dry Aged 160gr",
+      "id": 75,
+      "old_price": 17.9,
+      "new_price": 18.9
+    },
+    {
+      "name": "Dry Aged 320gr",
+      "id": 76,
+      "old_price": 20.9,
+      "new_price": 24.9
+    },
+    {
+      "name": "Feta Paniert",
+      "id": 77,
+      "old_price": 9.9,
+      "new_price": 8.9
+    },
+    {
+      "name": "Broccolir. m. Kartoffelr.",
+      "id": 78,
+      "old_price": 13.9,
+      "new_price": 11.9
+    },
+    {
+      "name": "Gemüse Burger",
+      "id": 80,
+      "old_price": 13.9,
+      "new_price": 11.9
+    },
+    {
+      "name": "Kaiserschmarrn",
+      "id": 101,
+      "old_price": 8.5,
+      "new_price": 8.9
+    },
+    {
+      "name": "Schweinebraten",
+      "id": 105,
+      "old_price": 24.9,
+      "new_price": 23.9
+    },
+    {
+      "name": "Magnus Still 0,75l",
+      "id": 146,
+      "old_price": 7.9,
+      "new_price": 8.5
+    },
+    {
+      "name": "Magnus Feinp. 0,75l",
+      "id": 147,
+      "old_price": 7.9,
+      "new_price": 8.5
+    },
+    {
+      "name": "Apfelsaft 0,2l",
+      "id": 160,
+      "old_price": 3.9,
+      "new_price": 4.0
+    },
+    {
+      "name": "Apfelsaft 0,4l",
+      "id": 161,
+      "old_price": 5.8,
+      "new_price": 6.0
+    },
+    {
+      "name": "Bananennektar 0,2l",
+      "id": 162,
+      "old_price": 3.9,
+      "new_price": 4.0
+    },
+    {
+      "name": "Bananennektar 0,4l",
+      "id": 163,
+      "old_price": 5.8,
+      "new_price": 6.0
+    },
+    {
+      "name": "Johannissaft 0,2l",
+      "id": 164,
+      "old_price": 3.9,
+      "new_price": 4.0
+    },
+    {
+      "name": "Johannissaft 0,4l",
+      "id": 165,
+      "old_price": 5.8,
+      "new_price": 6.0
+    },
+    {
+      "name": "KiBa 0,2l",
+      "id": 166,
+      "old_price": 3.9,
+      "new_price": 4.0
+    },
+    {
+      "name": "KiBa 0,4l",
+      "id": 167,
+      "old_price": 5.8,
+      "new_price": 6.0
+    },
+    {
+      "name": "Kirschnektar 0,2l",
+      "id": 168,
+      "old_price": 3.9,
+      "new_price": 4.0
+    },
+    {
+      "name": "Kirschnektar 0,4l",
+      "id": 169,
+      "old_price": 5.8,
+      "new_price": 6.0
+    },
+    {
+      "name": "Maracujanektar 0,2l",
+      "id": 170,
+      "old_price": 3.9,
+      "new_price": 4.0
+    },
+    {
+      "name": "Maracujanektar 0,4l",
+      "id": 171,
+      "old_price": 5.8,
+      "new_price": 6.0
+    },
+    {
+      "name": "Orangensaft 0,2l",
+      "id": 172,
+      "old_price": 3.9,
+      "new_price": 4.0
+    },
+    {
+      "name": "Orangensaft 0,4l",
+      "id": 173,
+      "old_price": 5.8,
+      "new_price": 6.0
+    },
+    {
+      "name": "Rhabarbersaft 0,2l",
+      "id": 174,
+      "old_price": 3.9,
+      "new_price": 4.0
+    },
+    {
+      "name": "Rhabarbersaft 0,4l",
+      "id": 175,
+      "old_price": 5.8,
+      "new_price": 6.0
+    },
+    {
+      "name": "Apfelschorle 0,2l",
+      "id": 178,
+      "old_price": 3.9,
+      "new_price": 4.0
+    },
+    {
+      "name": "Apfelschorle 0,4l",
+      "id": 179,
+      "old_price": 5.8,
+      "new_price": 6.0
+    },
+    {
+      "name": "Bananenschorle 0,2l",
+      "id": 180,
+      "old_price": 3.9,
+      "new_price": 4.0
+    },
+    {
+      "name": "Bananenschorle 0,4l",
+      "id": 181,
+      "old_price": 5.8,
+      "new_price": 6.0
+    },
+    {
+      "name": "Johannisschorle 0,2l",
+      "id": 182,
+      "old_price": 3.9,
+      "new_price": 4.0
+    },
+    {
+      "name": "Johannisschorle 0,4l",
+      "id": 183,
+      "old_price": 5.8,
+      "new_price": 6.0
+    },
+    {
+      "name": "Kirschschorle 0,2l",
+      "id": 184,
+      "old_price": 3.9,
+      "new_price": 4.0
+    },
+    {
+      "name": "Kirschschorle 0,4l",
+      "id": 185,
+      "old_price": 5.8,
+      "new_price": 6.0
+    },
+    {
+      "name": "Maracujaschorle 0,2l",
+      "id": 186,
+      "old_price": 3.9,
+      "new_price": 4.0
+    },
+    {
+      "name": "Maracujaschorle 0,4l",
+      "id": 187,
+      "old_price": 5.8,
+      "new_price": 6.0
+    },
+    {
+      "name": "Orangenschorle 0,2l",
+      "id": 188,
+      "old_price": 3.9,
+      "new_price": 4.0
+    },
+    {
+      "name": "Orangenschorle 0,4l",
+      "id": 189,
+      "old_price": 5.8,
+      "new_price": 6.0
+    },
+    {
+      "name": "Rhabarberschorle 0,2l",
+      "id": 190,
+      "old_price": 3.9,
+      "new_price": 4.0
+    },
+    {
+      "name": "Rhabarberschorle 0,4l",
+      "id": 191,
+      "old_price": 5.8,
+      "new_price": 6.0
+    },
+    {
+      "name": "Dunkelbier 0,3l",
+      "id": 194,
+      "old_price": 4.0,
+      "new_price": 4.5
+    },
+    {
+      "name": "Dunkelbier 0,5l",
+      "id": 195,
+      "old_price": 5.9,
+      "new_price": 6.4
+    },
+    {
+      "name": "Krefelder 0,3l",
+      "id": 198,
+      "old_price": 4.0,
+      "new_price": 4.5
+    },
+    {
+      "name": "Krefelder 0,5l",
+      "id": 199,
+      "old_price": 5.9,
+      "new_price": 6.4
+    },
+    {
+      "name": "Kellerbier 0,3l",
+      "id": 200,
+      "old_price": 4.0,
+      "new_price": 4.5
+    },
+    {
+      "name": "Kellerbier 0,5l",
+      "id": 201,
+      "old_price": 5.9,
+      "new_price": 6.4
+    },
+    {
+      "name": "Kristallweizen",
+      "id": 204,
+      "old_price": 5.9,
+      "new_price": 6.0
+    },
+    {
+      "name": "Dunkelweizen",
+      "id": 205,
+      "old_price": 5.9,
+      "new_price": 6.0
+    },
+    {
+      "name": "Alkfr. Weizen",
+      "id": 207,
+      "old_price": 5.9,
+      "new_price": 6.0
+    },
+    {
+      "name": "Hefeweizen",
+      "id": 202,
+      "old_price": 5.9,
+      "new_price": 6.0
+    },
+    {
+      "name": "Weinschorle 0,2l",
+      "id": 275,
+      "old_price": 5.5,
+      "new_price": 6.5
+    },
+    {
+      "name": "Espresso",
+      "id": 296,
+      "old_price": 2.5,
+      "new_price": 3.0
+    },
+    {
+      "name": "Espresso Doppelt",
+      "id": 297,
+      "old_price": 4.5,
+      "new_price": 5.5
+    },
+    {
+      "name": "Tasse Kaffee",
+      "id": 302,
+      "old_price": 3.5,
+      "new_price": 4.0
+    }
+  ],
+  "added": [
+    {
+      "type": "speisen",
+      "category": "Angebote",
+      "id": 306,
+      "name": "Steak Menü",
+      "price": 24.9
+    },
+    {
+      "type": "speisen",
+      "category": "Angebote",
+      "id": 307,
+      "name": "Spare Ribs Satt",
+      "price": 24.9
+    },
+    {
+      "type": "speisen",
+      "category": "Angebote",
+      "id": 308,
+      "name": "Burger Satt",
+      "price": 19.9
+    },
+    {
+      "type": "speisen",
+      "category": "Angebote",
+      "id": 309,
+      "name": "Kraftprotz",
+      "price": 29.9
+    },
+    {
+      "type": "speisen",
+      "category": "Angebote",
+      "id": 310,
+      "name": "Spargeltarzan",
+      "price": 19.9
+    },
+    {
+      "type": "speisen",
+      "category": "Angebote",
+      "id": 311,
+      "name": "Schweini-Teller",
+      "price": 24.9
+    },
+    {
+      "type": "speisen",
+      "category": "Vorspeisen/Suppen",
+      "id": 312,
+      "name": "Zwiebelsuppe",
+      "price": 7.9
+    },
+    {
+      "type": "speisen",
+      "category": "Vorspeisen/Suppen",
+      "id": 313,
+      "name": "Camembert",
+      "price": 8.9
+    },
+    {
+      "type": "speisen",
+      "category": "Angebote",
+      "id": 314,
+      "name": "Leberkäse",
+      "price": 12.9
+    },
+    {
+      "type": "speisen",
+      "category": "Angebote",
+      "id": 315,
+      "name": "Nürn. Rostbratwürst.",
+      "price": 13.9
+    },
+    {
+      "type": "getraenke",
+      "category": "Biere vom Fass",
+      "id": 316,
+      "name": "Weihenstephan 0,5",
+      "price": 5.9
+    },
+    {
+      "type": "getraenke",
+      "category": "Biere vom Fass",
+      "id": 317,
+      "name": "Weihenstephan 1l",
+      "price": 10.0
+    }
+  ],
+  "removed": [
+    {
+      "type": "speisen",
+      "category": "Bistro",
+      "id": 35,
+      "name": "Rinderhacksteak",
+      "price": 14.9
+    },
+    {
+      "type": "speisen",
+      "category": "Bistro",
+      "id": 36,
+      "name": "Steakstreifen",
+      "price": 16.9
+    },
+    {
+      "type": "speisen",
+      "category": "Specials",
+      "id": 47,
+      "name": "Holzfällersteak",
+      "price": 18.9
+    },
+    {
+      "type": "speisen",
+      "category": "Fisch",
+      "id": 57,
+      "name": "Zanderfilet",
+      "price": 25.9
+    },
+    {
+      "type": "speisen",
+      "category": "Fisch",
+      "id": 58,
+      "name": "Mendoza Fischplatte",
+      "price": 27.9
+    },
+    {
+      "type": "speisen",
+      "category": "Burger Mania",
+      "id": 63,
+      "name": "Hawaii Burger 160gr",
+      "price": 14.9
+    },
+    {
+      "type": "speisen",
+      "category": "Burger Mania",
+      "id": 64,
+      "name": "Hawaii Burger 320gr",
+      "price": 17.5
+    },
+    {
+      "type": "speisen",
+      "category": "Burger Mania",
+      "id": 71,
+      "name": "Big Danmark 160gr",
+      "price": 15.9
+    },
+    {
+      "type": "speisen",
+      "category": "Burger Mania",
+      "id": 72,
+      "name": "Big Danmark 320gr",
+      "price": 19.9
+    },
+    {
+      "type": "speisen",
+      "category": "Burger Mania",
+      "id": 73,
+      "name": "Onion Crisp 160gr",
+      "price": 16.9
+    },
+    {
+      "type": "speisen",
+      "category": "Burger Mania",
+      "id": 74,
+      "name": "Onion Crisp 320gr",
+      "price": 19.9
+    },
+    {
+      "type": "speisen",
+      "category": "Vegetarisch",
+      "id": 79,
+      "name": "Green Potato",
+      "price": 12.9
+    },
+    {
+      "type": "speisen",
+      "category": "Vegetarisch",
+      "id": 81,
+      "name": "Veg. Schnitzel",
+      "price": 15.9
+    },
+    {
+      "type": "speisen",
+      "category": "Angebote",
+      "id": 97,
+      "name": "Scampi D.C. Pfanne",
+      "price": 23.9
+    },
+    {
+      "type": "speisen",
+      "category": "Angebote",
+      "id": 98,
+      "name": "Gänsekuele",
+      "price": 29.9
+    },
+    {
+      "type": "speisen",
+      "category": "Angebote",
+      "id": 99,
+      "name": "Hirschsteak",
+      "price": 28.9
+    },
+    {
+      "type": "speisen",
+      "category": "Angebote",
+      "id": 100,
+      "name": "Theo Evermann Spare Ribs",
+      "price": 25.9
+    },
+    {
+      "type": "speisen",
+      "category": "Angebote",
+      "id": 103,
+      "name": "Mexican Burger",
+      "price": 22.9
+    },
+    {
+      "type": "speisen",
+      "category": "Angebote",
+      "id": 104,
+      "name": "Kalbsleber",
+      "price": 23.9
+    },
+    {
+      "type": "getraenke",
+      "category": "Alkfr. Getränke 0,4l",
+      "id": 157,
+      "name": "Fassbr. Holunder",
+      "price": 4.5
+    },
+    {
+      "type": "getraenke",
+      "category": "Alkfr. Getränke 0,4l",
+      "id": 158,
+      "name": "Fassbr. Rhabarber",
+      "price": 4.5
+    },
+    {
+      "type": "getraenke",
+      "category": "Alkfr. Getränke 0,4l",
+      "id": 159,
+      "name": "Fassbr. Maracuja",
+      "price": 4.5
+    },
+    {
+      "type": "getraenke",
+      "category": "Säfte",
+      "id": 176,
+      "name": "Tomatensaft 0,2l",
+      "price": 3.9
+    },
+    {
+      "type": "getraenke",
+      "category": "Säfte",
+      "id": 177,
+      "name": "Tomatensaft 0,4l",
+      "price": 6.0
+    },
+    {
+      "type": "getraenke",
+      "category": "Heiße Getränke",
+      "id": 305,
+      "name": "Limoncello Hot Don",
+      "price": 6.5
+    }
+  ],
+  "restored": [
+    {
+      "type": "speisen",
+      "category": "Steaks",
+      "id": 30,
+      "name": "Dry Aged Rumpsteak",
+      "price": 39.9
+    },
+    {
+      "type": "speisen",
+      "category": "Steaks",
+      "id": 31,
+      "name": "Dry Aged Entrecôte",
+      "price": 41.9
+    },
+    {
+      "type": "speisen",
+      "category": "Steaks",
+      "id": 32,
+      "name": "Dry Aged Filet",
+      "price": 47.9
+    },
+    {
+      "type": "speisen",
+      "category": "Steaks",
+      "id": 33,
+      "name": "T-Bone Steak",
+      "price": 55.9
+    },
+    {
+      "type": "speisen",
+      "category": "Kinder",
+      "id": 90,
+      "name": "Dinosaurier",
+      "price": 6.5
+    },
+    {
+      "type": "speisen",
+      "category": "Kinder",
+      "id": 91,
+      "name": "Nemo",
+      "price": 6.9
+    },
+    {
+      "type": "speisen",
+      "category": "Kinder",
+      "id": 92,
+      "name": "Lucky Luke R",
+      "price": 7.9
+    },
+    {
+      "type": "speisen",
+      "category": "Kinder",
+      "id": 93,
+      "name": "Lucky Luke H",
+      "price": 7.9
+    },
+    {
+      "type": "speisen",
+      "category": "Kinder",
+      "id": 94,
+      "name": "Ferkel",
+      "price": 7.5
+    },
+    {
+      "type": "speisen",
+      "category": "Kinder",
+      "id": 95,
+      "name": "Eisbär",
+      "price": 1.9
+    },
+    {
+      "type": "speisen",
+      "category": "Beilagen",
+      "id": 112,
+      "name": "Maiskörner",
+      "price": 4.5
+    },
+    {
+      "type": "speisen",
+      "category": "Beilagen",
+      "id": 117,
+      "name": "Kroketten",
+      "price": 5.0
+    },
+    {
+      "type": "speisen",
+      "category": "Beilagen",
+      "id": 118,
+      "name": "Salzkartoffeln",
+      "price": 5.5
+    },
+    {
+      "type": "speisen",
+      "category": "Beilagen",
+      "id": 119,
+      "name": "Kartoffelpüree",
+      "price": 5.0
+    },
+    {
+      "type": "speisen",
+      "category": "Beilagen",
+      "id": 120,
+      "name": "Rosmarinkartoffeln",
+      "price": 5.5
+    },
+    {
+      "type": "speisen",
+      "category": "Beilagen",
+      "id": 121,
+      "name": "Reis",
+      "price": 4.0
+    },
+    {
+      "type": "speisen",
+      "category": "Beilagen",
+      "id": 122,
+      "name": "gebratene Zwiebeln",
+      "price": 4.0
+    },
+    {
+      "type": "speisen",
+      "category": "Mittag",
+      "id": 129,
+      "name": "Mittag 1",
+      "price": 11.9
+    },
+    {
+      "type": "speisen",
+      "category": "Mittag",
+      "id": 130,
+      "name": "Mittag 2",
+      "price": 10.9
+    },
+    {
+      "type": "speisen",
+      "category": "Mittag",
+      "id": 131,
+      "name": "Mittag 3",
+      "price": 10.9
+    },
+    {
+      "type": "speisen",
+      "category": "Mittag",
+      "id": 132,
+      "name": "Mittag 4",
+      "price": 11.9
+    },
+    {
+      "type": "speisen",
+      "category": "Mittag",
+      "id": 133,
+      "name": "Mittag 5",
+      "price": 10.9
+    },
+    {
+      "type": "speisen",
+      "category": "Mittag",
+      "id": 134,
+      "name": "Mittag 6",
+      "price": 12.9
+    },
+    {
+      "type": "getraenke",
+      "category": "Biere vom Fass",
+      "id": 203,
+      "name": "Bierprobe",
+      "price": 7.5
+    },
+    {
+      "type": "getraenke",
+      "category": "Fl. Biere",
+      "id": 209,
+      "name": "Berliner Weisse",
+      "price": 5.5
+    },
+    {
+      "type": "getraenke",
+      "category": "Cocktail",
+      "id": 210,
+      "name": "Piña Colada",
+      "price": 9.9
+    },
+    {
+      "type": "getraenke",
+      "category": "Cocktail",
+      "id": 211,
+      "name": "Sex on the Beach",
+      "price": 9.9
+    },
+    {
+      "type": "getraenke",
+      "category": "Cocktail",
+      "id": 212,
+      "name": "Sportsman",
+      "price": 7.9
+    },
+    {
+      "type": "getraenke",
+      "category": "Cocktail",
+      "id": 213,
+      "name": "Tequila Sunrise",
+      "price": 9.9
+    },
+    {
+      "type": "getraenke",
+      "category": "Aperitif",
+      "id": 232,
+      "name": "Aperol 4cl",
+      "price": 4.0
+    },
+    {
+      "type": "getraenke",
+      "category": "Aperitif",
+      "id": 239,
+      "name": "Lillet Wild Berry",
+      "price": 6.5
+    },
+    {
+      "type": "getraenke",
+      "category": "Aperitif",
+      "id": 241,
+      "name": "Aperitivo Bitter Lemon Spritz",
+      "price": 7.5
+    },
+    {
+      "type": "getraenke",
+      "category": "Aperitif",
+      "id": 243,
+      "name": "Limoncello Wildberry Spritz",
+      "price": 7.5
+    },
+    {
+      "type": "getraenke",
+      "category": "Aperitif",
+      "id": 244,
+      "name": "HH Aperitivo Spritz",
+      "price": 5.5
+    },
+    {
+      "type": "getraenke",
+      "category": "Aperitif",
+      "id": 245,
+      "name": "HH Aperitivo Bitter Lemon Spritz",
+      "price": 5.5
+    },
+    {
+      "type": "getraenke",
+      "category": "Aperitif",
+      "id": 246,
+      "name": "HH Limoncello Spritz",
+      "price": 5.5
+    },
+    {
+      "type": "getraenke",
+      "category": "Aperitif",
+      "id": 247,
+      "name": "HH Limoncello Wildberry Spritz",
+      "price": 5.5
+    },
+    {
+      "type": "getraenke",
+      "category": "Schaumweine",
+      "id": 264,
+      "name": "Piccolo 0,2l",
+      "price": 7.4
+    },
+    {
+      "type": "getraenke",
+      "category": "Schaumweine",
+      "id": 265,
+      "name": "Paul Delane 0,75l",
+      "price": 33.0
+    },
+    {
+      "type": "getraenke",
+      "category": "Heiße Getränke",
+      "id": 304,
+      "name": "Glühwein",
+      "price": 6.5
+    }
+  ]
+}
