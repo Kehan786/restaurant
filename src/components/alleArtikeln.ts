@@ -161,15 +161,13 @@ export const initialMenu: MenuData = {
     {
       name: "Angebote",
       items: [
-        { id: 105, name: "Schweinebraten", price: 23.90 },
-        { id: 306, name: "Steak Menü", price: 24.90 },
         { id: 307, name: "Spare Ribs Satt", price: 24.90 },
         { id: 308, name: "Burger Satt", price: 19.90 },
-        { id: 309, name: "Kraftprotz", price: 29.90 },
-        { id: 310, name: "Spargeltarzan", price: 19.90 },
-        { id: 311, name: "Schweini-Teller", price: 24.90 },
-        { id: 314, name: "Leberkäse", price: 12.90 },
-        { id: 315, name: "Nürn. Rostbratwürst.", price: 13.90 },
+        { id: 318, name: "Scampi Della Casa", price: 27.90 },
+        { id: 319, name: "Lachsfilet (Advent)", price: 32.90 },
+        { id: 320, name: "Hirschsteak", price: 32.90 },
+        { id: 321, name: "Santa Claus Teller", price: 32.90 },
+        { id: 322, name: "Gänsekeule", price: 33.90 },
       ],
     },
     {

@@ -53,7 +53,7 @@ export const suppliers: Supplier[] = [
     id: "stockhausen",
     name: "Stockhausen Gastro Service (K-Nr.: 32474)",
     contactType: "email",
-    contact: "info@stockhausen-gastro.de",
+    contact: "bestellung@stockhausen-gastro.de",
     items: [
       { id: "st1", articleNumber: "3780", name: "American-Dressing (5kg)", unit: "Eimer" },
       { id: "st2", articleNumber: "3781", name: "French Dressing (5kg)", unit: "Eimer" },
